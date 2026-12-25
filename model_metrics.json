@@ -1,0 +1,52 @@
+{
+  "dataset": "UCI Seoul Bike Sharing Demand",
+  "rows": 8760,
+  "train_rows": 7008,
+  "test_rows": 1752,
+  "features": [
+    "Hour",
+    "Temperature_C",
+    "Humidity_Pct",
+    "Wind_Speed_ms",
+    "Visibility_10m",
+    "Dew_Point_C",
+    "Solar_Radiation",
+    "Rainfall_mm",
+    "Snowfall_cm",
+    "Seasons",
+    "Holiday",
+    "Functioning_Day"
+  ],
+  "target": "Rented_Bike_Count",
+  "best_model": "HistGradientBoosting Regressor",
+  "comparison": {
+    "Random Forest Regressor": {
+      "r2": 0.8624,
+      "rmse": 239.48,
+      "mae": 145.11,
+      "cv_r2_mean": 0.8717,
+      "cv_r2_std": 0.0079
+    },
+    "HistGradientBoosting Regressor": {
+      "r2": 0.8768,
+      "rmse": 226.53,
+      "mae": 139.51,
+      "cv_r2_mean": 0.8848,
+      "cv_r2_std": 0.0089
+    }
+  },
+  "feature_importance": {
+    "Temperature_C": 0.314,
+    "Hour": 0.2884,
+    "Solar_Radiation": 0.0947,
+    "Functioning_Day": 0.0902,
+    "Humidity_Pct": 0.0674,
+    "Rainfall_mm": 0.0445,
+    "Seasons": 0.0354,
+    "Dew_Point_C": 0.0307,
+    "Visibility_10m": 0.0172,
+    "Wind_Speed_ms": 0.0154,
+    "Holiday": 0.0017,
+    "Snowfall_cm": 0.0005
+  }
+}
