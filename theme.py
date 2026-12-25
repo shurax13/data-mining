@@ -49,9 +49,19 @@ def inject_theme():
             fill: #CBD5E1 !important;
         }
         .block-container {
-            padding-top: 1.8rem !important;
+            padding-top: 4.2rem !important;
             padding-bottom: 2.5rem !important;
             max-width: 1240px;
+        }
+
+        
+        code {
+            background-color: rgba(34, 211, 238, 0.14) !important;
+            color: #67E8F9 !important;
+            border: 1px solid rgba(34, 211, 238, 0.25);
+            border-radius: 6px;
+            padding: 0.1rem 0.4rem;
+            font-size: 0.86em;
         }
 
         /* Sidebar */
